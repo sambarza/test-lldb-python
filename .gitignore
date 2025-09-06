@@ -1,0 +1,12 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+_mymodule.cpython-39-darwin.so
+native/_mymodule.cpython-313-darwin.so
